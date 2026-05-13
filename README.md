@@ -1,50 +1,19 @@
-# Seoul_Bike_Rentals_dataset
+# Seoul Bike Rentals: Regression
 
+Built with guidance from the [Machine Learning course](https://www.youtube.com/watch?v=i_LwzRVP7bg) by Kylie Ying and freeCodeCamp.org.
 
+---
+## Dataset
 
-### Data Set Information:
+The dataset was retrieved from the [UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/datasets/Seoul+Bike+Sharing+Demand). It contains weather information (Temperature, Humidity, Windspeed, Visibility, Dewpoint, Solar radiation, Snowfall, Rainfall), the number of bikes rented per hour and date information.
 
-Currently Rental bikes are introduced in many urban cities for the enhancement of mobility comfort. It is important to make the rental bike available and accessible to the public at the right time as it lessens the waiting time. Eventually, providing the city with a stable supply of rental bikes becomes a major concern. The crucial part is the prediction of bike count required at each hour for the stable supply of rental bikes.
+Bike-sharing systems face a core supply challenge: bikes need to be available at the right stations at the right time. Being able to predict rental demand from environmental conditions helps city operators maintain a stable and accessible supply throughout the day, so I analyzed their availability at noon with disregard to some classes that seemed to have no correlation to the data when isolated for simplification and noise cutting.
 
-The dataset contains weather information (Temperature, Humidity, Windspeed, Visibility, Dewpoint, Solar radiation, Snowfall, Rainfall), the number of bikes rented per hour and date information.
+## Setup
 
-#### URL : https://archive.ics.uci.edu/ml/datasets/Seoul+Bike+Sharing+Demand
-
-
-### Dataset informations
-
-Date : year-month-day
-Rented Bike count - Count of bikes rented at each hour
-Hour - Hour of he day
-Temperature-Temperature in Celsius
-Humidity - %
-Windspeed - m/s
-Visibility - 10m
-Dew point temperature - Celsius
-Solar radiation - MJ/m2
-Rainfall - mm
-Snowfall - cm
-Seasons - Winter, Spring, Summer, Autumn
-Holiday - Holiday/No holiday
-Functional Day - NoFunc(Non Functional Hours), Fun(Functional hours)
-
-
-
-# Seoul Bike Rentals dataset
-
-
-
-### Data Set Information:
-
-#### Currently Rental bikes are introduced in many urban cities for the enhancement of mobility comfort. It is important to make the rental bike available and accessible to the public at the right time as it lessens the waiting time. Eventually, providing the city with a stable supply of rental bikes becomes a major concern. The crucial part is the prediction of bike count required at each hour for the stable supply of rental bikes. 
-
-#### The dataset contains weather information (Temperature, Humidity, Windspeed, Visibility, Dewpoint, Solar radiation, Snowfall, Rainfall), the number of bikes rented per hour and date information.
-
-#####  URL : https://archive.ics.uci.edu/ml/datasets/Seoul+Bike+Sharing+Demand
-
-
-
-### The best model after grid search is the Random Forest Regressor	with 0.83 score
-
-
-
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+jupyter notebook main.ipynb
+```
